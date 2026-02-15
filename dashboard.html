@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard - GlintX AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<!-- NAVBAR -->
+<div class="navbar">
+
+  <div class="nav-left">
+    <img src="logo.png" class="nav-logo">
+    <h2>GlintX AI</h2>
+  </div>
+
+  <div class="nav-right">
+
+    <!-- Notification -->
+    <span class="icon" onclick="goNotifications()">🔔</span>
+
+    <!-- Hamburger Menu -->
+    <div class="menu-container">
+      <span class="icon" onclick="toggleMenu()">☰</span>
+
+      <div class="dropdown" id="dropdownMenu">
+        <a href="profile.html">Profile</a>
+        <a href="notifications.html">Notifications</a>
+        <a href="settings.html">Settings</a>
+        <a href="#" onclick="logout()">Logout</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  <!-- LEFT SIDE -->
+  <div class="nav-left">
+    <img src="logo.png" width="35">
+    <span class="brand">GlintX AI</span>
+  </div>
+
+  <!-- RIGHT SIDE -->
+  <div class="nav-right">
+
+    <!-- Notification Icon -->
+    <span style="cursor:pointer;" onclick="goNotifications()">🔔</span>
+
+    <!-- Settings Icon -->
+    <span style="cursor:pointer;" onclick="goSettings()">⚙</span>
+
+    <!-- PROFILE SECTION (UPDATED PART) -->
+    <div class="profile" onclick="goProfile()" style="cursor:pointer;">
+      <img src="profile.png">
+      <span id="usernameDisplay"></span>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+  <div class="card">
+    <h2>Welcome Back 👋</h2>
+    <p>Continue your learning journey.</p>
+    <br>
+    <button class="btn" onclick="goLevels()">Start Learning</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

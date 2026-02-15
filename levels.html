@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Levels - GlintX AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+
+  <div class="nav-left">
+    <span style="cursor:pointer;" onclick="goDashboard()">⬅ Dashboard</span>
+  </div>
+
+  <div class="nav-right">
+    <span style="cursor:pointer;" onclick="goNotifications()">🔔</span>
+    <span style="cursor:pointer;" onclick="goSettings()">⚙</span>
+  </div>
+
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+
+  <div class="card">
+    <h2>Select Your Learning Level</h2>
+    <p>Choose the level that matches your skills.</p>
+  </div>
+
+  <div class="level-grid">
+
+    <!-- BEGINNER -->
+    <div class="card level-card" onclick="goBeginner()">
+      <h3>Beginner </h3>
+      <p>Start from programming basics.</p>
+    </div>
+
+    <!-- INTERMEDIATE -->
+    <div class="card level-card" onclick="goIntermediate()">
+      <h3>Intermediate </h3>
+      <p>Build real applications.</p>
+    </div>
+
+    <!-- EXPERT -->
+    <div class="card level-card" onclick="goExpert()">
+      <h3>Expert </h3>
+      <p>Advanced and industry-level projects.</p>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

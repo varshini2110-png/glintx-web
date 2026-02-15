@@ -1,0 +1,165 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Segoe UI;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+}
+
+/* FULL LOGO BACKGROUND FOR LOGIN */
+.login-bg{
+  background:url("logo.png") no-repeat center center fixed;
+  background-size:300px;
+  background-color:#0f172a;
+}
+
+/* CENTER SCREEN */
+.center-screen{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+/* CARD */
+.card{
+  background:rgba(30,41,59,0.9);
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 0 25px rgba(0,255,255,0.2);
+  margin-bottom:20px;
+}
+
+/* INPUTS */
+input{
+  width:100%;
+  padding:12px;
+  margin:10px 0;
+  border:none;
+  border-radius:6px;
+  background:#334155;
+  color:white;
+}
+
+input::placeholder{
+  color:#cbd5e1;
+}
+
+/* BUTTON */
+.btn{
+  width:100%;
+  padding:12px;
+  background:#06b6d4;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+  color:black;
+}
+
+.btn:hover{
+  background:#22d3ee;
+}
+
+/* NAVBAR */
+.navbar{
+  background:#1e293b;
+  padding:15px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.container{
+  padding:40px;
+}
+
+/* CHAT STYLE */
+.chat-container{
+  height:250px;
+  overflow-y:auto;
+  background:#1e293b;
+  padding:15px;
+  border-radius:10px;
+  margin-bottom:15px;
+}
+
+.user-msg{
+  text-align:right;
+  color:#22d3ee;
+}
+
+.ai-msg{
+  text-align:left;
+  color:#f1f5f9;
+}
+/* NAVBAR ALIGNMENT UPDATE */
+
+.navbar{
+  position:fixed;
+  top:0;
+  width:100%;
+  height:70px;
+  background:rgba(0,0,0,0.9);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:0 20px;
+  z-index:1000;
+}
+
+.nav-left{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.nav-logo{
+  width:35px;
+}
+
+.nav-right{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+
+.icon{
+  font-size:20px;
+  cursor:pointer;
+}
+
+/* DROPDOWN MENU */
+
+.menu-container{
+  position:relative;
+}
+
+.dropdown{
+  display:none;
+  position:absolute;
+  right:0;
+  top:35px;
+  background:#111;
+  border-radius:8px;
+  box-shadow:0 0 10px #00e5ff;
+  min-width:150px;
+}
+
+.dropdown a{
+  display:block;
+  padding:10px;
+  color:white;
+  text-decoration:none;
+  border-bottom:1px solid #222;
+}
+
+.dropdown a:hover{
+  background:#00e5ff;
+  color:black;
+}
+

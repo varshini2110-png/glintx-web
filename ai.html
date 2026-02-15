@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Mentor - GlintX AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <div class="nav-left">
+    <span style="cursor:pointer;" onclick="goDashboard()">⬅ Dashboard</span>
+  </div>
+
+  <div class="nav-right">
+    <div class="profile" onclick="goProfile()" style="cursor:pointer;">
+      <img src="profile.png">
+      <span id="usernameDisplay"></span>
+    </div>
+  </div>
+</div>
+
+<!-- CHAT CONTAINER -->
+<div class="container">
+
+  <div class="card">
+    <h2>AI Mentor 🤖</h2>
+    <p>Ask anything about your learning.</p>
+  </div>
+
+  <div class="card chat-box" id="chatBox" 
+       style="height:350px; overflow-y:auto; margin-top:20px;">
+  </div>
+
+  <div class="card" style="margin-top:10px;">
+    <input type="text" 
+           id="userInput" 
+           placeholder="Type your question..."
+           style="width:75%; padding:10px;">
+
+    <button class="btn" onclick="sendMessage()">Send</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

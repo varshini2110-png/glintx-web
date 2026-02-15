@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Beginner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <span onclick="goLevels()">⬅ Levels</span>
+</div>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Beginner Learning </h2>
+    <ul>
+      <li>Variables</li>
+      <li>Loops</li>
+      <li>Functions</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Ask AI Mentor</h3>
+
+    <div id="chatBox" class="chat-container"></div>
+
+    <input type="text" id="userInput" placeholder="Type your question...">
+    <button class="btn" onclick="sendMessage()">Send</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
